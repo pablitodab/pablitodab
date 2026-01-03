@@ -1,16 +1,15 @@
 ## Hi there 👋
+Soy Pablo, estudiante de Ingeniería Informática de Madrid.
 
-<!--
-**pablitodab/pablitodab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Actualmente aprendiendo Javascript y desarrollo de aplicaciones web. https://pablitoda.com
 
-Here are some ideas to get you started:
+## Tools & Tech
+- HTML, CSS, Javascript
+- C, SQL
+- Nginx, Apache, DDNS, DNS, FTP, Redes
+- Windows/Linux/MV google cloud
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Algo sobre mi:
+- 🛹Deporte y gimnasio
+- 🏯Viajar
+- 🎯Me gusta crear proyectos útiles y funcionales
